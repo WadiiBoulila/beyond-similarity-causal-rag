@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1277" height="700" viewBox="0 0 1277 700" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif">
+<rect width="1277" height="700" fill="#ffffff"/>
+<text x="638" y="42" text-anchor="middle" font-size="22" font-weight="bold" fill="#00008b">Evaluation landscape for causal &amp; counterfactual RAG systems</text>
+<rect x="32" y="86" width="426" height="602" rx="0" fill="#f5f5f5" stroke="#666666" stroke-width="1.2"/>
+<text x="245" y="124" font-size="18" font-weight="bold" fill="#444444" text-anchor="middle">CURRENT PRACTICES</text>
+<text x="245" y="148" font-size="13" fill="#777777" text-anchor="middle">(Fragmented, Task specific)</text>
+<rect x="58" y="166" width="374" height="108" rx="12" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.4"/>
+<text x="245" y="194" font-size="16" font-weight="bold" fill="#333333" text-anchor="middle">Retrieval Metrics</text>
+<circle cx="96" cy="225" r="2" fill="#333333"/>
+<text x="110" y="230" font-size="14" fill="#333333" text-anchor="start">MRR, NDCG, Recall@K</text>
+<rect x="58" y="283" width="374" height="108" rx="12" fill="#d5e8d4" stroke="#82b366" stroke-width="1.4"/>
+<text x="245" y="311" font-size="16" font-weight="bold" fill="#333333" text-anchor="middle">Generation Metrics</text>
+<circle cx="96" cy="342" r="2" fill="#333333"/>
+<text x="110" y="347" font-size="14" fill="#333333" text-anchor="start">BLEU, ROUGE, BERTScore</text>
+<rect x="58" y="400" width="374" height="108" rx="12" fill="#f9f7ed" stroke="#000000" stroke-width="1.4"/>
+<text x="245" y="428" font-size="16" font-weight="bold" fill="#333333" text-anchor="middle">Faithfulness Metrics</text>
+<circle cx="96" cy="459" r="2" fill="#333333"/>
+<text x="110" y="464" font-size="14" fill="#333333" text-anchor="start">Attribution scores</text>
+<rect x="58" y="517" width="374" height="108" rx="12" fill="#fff2cc" stroke="#d6b656" stroke-width="1.4"/>
+<text x="245" y="545" font-size="16" font-weight="bold" fill="#333333" text-anchor="middle">Robustness Metrics</text>
+<circle cx="96" cy="576" r="2" fill="#333333"/>
+<text x="110" y="581" font-size="14" fill="#333333" text-anchor="start">OMSR</text>
+<rect x="40" y="640" width="410" height="40" rx="3" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="54" y="665" font-size="12" fill="#4c5661" text-anchor="start">✘</text>
+<text x="71" y="665" font-size="12" fill="#4c5661" text-anchor="start">Fragmentation</text>
+<text x="156" y="665" font-size="12" fill="#4c5661" text-anchor="start">✘</text>
+<text x="173" y="665" font-size="12" fill="#4c5661" text-anchor="start">No unified causal score</text>
+<text x="310" y="665" font-size="12" fill="#4c5661" text-anchor="start">✘</text>
+<text x="327" y="665" font-size="12" fill="#4c5661" text-anchor="start">Domain-specific only</text>
+<line x1="458" y1="395" x2="566" y2="395" stroke="#1f6f9f" stroke-width="1.2"/><path d="M566 395l-7-3.5v7z" fill="#1f6f9f"/>
+<rect x="466" y="278" width="88" height="60" rx="0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.2"/>
+<text x="510" y="304" font-size="14" font-weight="bold" fill="#4a5fd0" text-anchor="middle">Integration</text>
+<text x="510" y="321" font-size="14" font-weight="bold" fill="#4a5fd0" text-anchor="middle">Pathway</text>
+<rect x="568" y="86" width="680" height="602" rx="0" fill="#f5f5f5" stroke="#666666" stroke-width="1.2"/>
+<text x="908" y="124" font-size="18" font-weight="bold" fill="#444444" text-anchor="middle">PROPOSED INTEGRATION PATHWAY</text>
+<text x="908" y="148" font-size="13" fill="#777777" text-anchor="middle">(Unified causal framework)</text>
+<text x="908" y="194" font-size="17" font-weight="bold" fill="#333333" text-anchor="middle">CAUSAL EVALUATION CORE</text>
+<rect x="578" y="214" width="161" height="196" rx="0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.6"/>
+<text x="658.5" y="236" font-size="14" font-weight="bold" fill="#333333" text-anchor="middle">Causal</text>
+<text x="658.5" y="253" font-size="14" font-weight="bold" fill="#333333" text-anchor="middle">faithfulness</text>
+<circle cx="589" cy="278" r="2" fill="#333333"/>
+<text x="598" y="282" font-size="11" fill="#333333" text-anchor="start">CRS : Causal Relevance</text>
+<text x="598" y="295" font-size="11" fill="#333333" text-anchor="start">Score</text>
+<circle cx="589" cy="314" r="2" fill="#333333"/>
+<text x="598" y="318" font-size="11" fill="#333333" text-anchor="start">CCS : Causal Consistency</text>
+<text x="598" y="331" font-size="11" fill="#333333" text-anchor="start">Score</text>
+<circle cx="589" cy="350" r="2" fill="#333333"/>
+<text x="598" y="354" font-size="11" fill="#333333" text-anchor="start">CAS : Counterfactual</text>
+<text x="598" y="367" font-size="11" fill="#333333" text-anchor="start">Attribution Score</text>
+<circle cx="589" cy="386" r="2" fill="#333333"/>
+<text x="598" y="390" font-size="11" fill="#333333" text-anchor="start">CCE : Causal Calibration</text>
+<text x="598" y="403" font-size="11" fill="#333333" text-anchor="start">Error</text>
+<rect x="745" y="214" width="161" height="196" rx="0" fill="#d5e8d4" stroke="#82b366" stroke-width="1.6"/>
+<text x="825.5" y="236" font-size="14" font-weight="bold" fill="#333333" text-anchor="middle">Counterfactual</text>
+<text x="825.5" y="253" font-size="14" font-weight="bold" fill="#333333" text-anchor="middle">consistency</text>
+<circle cx="756" cy="278" r="2" fill="#333333"/>
+<text x="765" y="282" font-size="11" fill="#333333" text-anchor="start">CSC : Counterfactual</text>
+<text x="765" y="295" font-size="11" fill="#333333" text-anchor="start">Scenario Consistency</text>
+<rect x="912" y="214" width="161" height="196" rx="0" fill="#ffffff" stroke="#333333" stroke-width="1.6"/>
+<text x="992.5" y="236" font-size="14" font-weight="bold" fill="#333333" text-anchor="middle">Interventional</text>
+<text x="992.5" y="253" font-size="14" font-weight="bold" fill="#333333" text-anchor="middle">validity</text>
+<circle cx="923" cy="278" r="2" fill="#333333"/>
+<text x="932" y="282" font-size="11" fill="#333333" text-anchor="start">IVS : Interventional</text>
+<text x="932" y="295" font-size="11" fill="#333333" text-anchor="start">Validity Score</text>
+<line x1="924" y1="306" x2="1061" y2="306" stroke="#bbbbbb" stroke-width="1"/>
+<text x="992.5" y="328" font-size="14" font-weight="bold" fill="#333333" text-anchor="middle">Temporal consistency</text>
+<circle cx="923" cy="353" r="2" fill="#333333"/>
+<text x="932" y="357" font-size="11" fill="#333333" text-anchor="start">TCC : Temporal-Causal</text>
+<text x="932" y="370" font-size="11" fill="#333333" text-anchor="start">Consistency</text>
+<rect x="1079" y="214" width="161" height="196" rx="0" fill="#fff2cc" stroke="#d6b656" stroke-width="1.6"/>
+<text x="1159.5" y="236" font-size="14" font-weight="bold" fill="#333333" text-anchor="middle">Stability and</text>
+<text x="1159.5" y="253" font-size="14" font-weight="bold" fill="#333333" text-anchor="middle">robustness</text>
+<circle cx="1090" cy="278" r="2" fill="#333333"/>
+<text x="1099" y="282" font-size="11" fill="#333333" text-anchor="start">PSI : Paraphrase Stability</text>
+<text x="1099" y="295" font-size="11" fill="#333333" text-anchor="start">Index</text>
+<circle cx="1090" cy="314" r="2" fill="#333333"/>
+<text x="1099" y="318" font-size="11" fill="#333333" text-anchor="start">ERD : Environment-wise</text>
+<text x="1099" y="331" font-size="11" fill="#333333" text-anchor="start">Recall Drop</text>
+<circle cx="1090" cy="350" r="2" fill="#333333"/>
+<text x="1099" y="354" font-size="11" fill="#333333" text-anchor="start">VRI : Visual Robustness</text>
+<text x="1099" y="367" font-size="11" fill="#333333" text-anchor="start">Index</text>
+<rect x="598" y="424" width="624" height="110" rx="10" fill="#fff2cc" stroke="#d6b656" stroke-width="1.2" stroke-dasharray="5 3"/>
+<text x="910" y="452" font-size="16" font-weight="bold" fill="#333333" text-anchor="middle">Standardized Protocols</text>
+<circle cx="770" cy="475" r="2" fill="#333333"/>
+<text x="784" y="480" font-size="14" fill="#333333" text-anchor="start">Intervention-based validation</text>
+<circle cx="770" cy="496" r="2" fill="#333333"/>
+<text x="784" y="501" font-size="14" fill="#333333" text-anchor="start">Counterfactual stress-testing</text>
+<circle cx="770" cy="517" r="2" fill="#333333"/>
+<text x="784" y="522" font-size="14" fill="#333333" text-anchor="start">Human-AI collaborative evaluation</text>
+<rect x="598" y="548" width="624" height="110" rx="10" fill="#e1d5e7" stroke="#9673a6" stroke-width="1.2"/>
+<text x="910" y="576" font-size="16" font-weight="bold" fill="#333333" text-anchor="middle">Unified Benchmark : CARES</text>
+<circle cx="770" cy="599" r="2" fill="#333333"/>
+<text x="784" y="604" font-size="14" fill="#333333" text-anchor="start">Multi-domain evaluation tracks</text>
+<circle cx="770" cy="620" r="2" fill="#333333"/>
+<text x="784" y="625" font-size="14" fill="#333333" text-anchor="start">Synthetic intervention generation</text>
+<circle cx="770" cy="641" r="2" fill="#333333"/>
+<text x="784" y="646" font-size="14" fill="#333333" text-anchor="start">Causal metric standardization</text>
+<text x="622" y="680" font-size="13" font-weight="bold" fill="#0a8a0a" text-anchor="start">✔</text>
+<text x="644" y="680" font-size="13.5" font-weight="bold" fill="#0a8a0a" text-anchor="start">Integrated assessment</text>
+<text x="822" y="680" font-size="13" font-weight="bold" fill="#0a8a0a" text-anchor="start">✔</text>
+<text x="844" y="680" font-size="13.5" font-weight="bold" fill="#0a8a0a" text-anchor="start">Cross-domain comparability</text>
+<text x="1048" y="680" font-size="13" font-weight="bold" fill="#0a8a0a" text-anchor="start">✔</text>
+<text x="1070" y="680" font-size="13.5" font-weight="bold" fill="#0a8a0a" text-anchor="start">Causal fidelity metrics</text>
+</svg>

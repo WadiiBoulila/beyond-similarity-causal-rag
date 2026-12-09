@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the survey below."
+title: "Beyond Similarity: Companion Website"
+type: dataset
+authors:
+  - family-names: "Boulila"
+    given-names: "Wadii"
+    affiliation: "Robotics and Internet of Things Laboratory, Prince Sultan University"
+  - family-names: "Jamaoui"
+    given-names: "Nihed"
+    affiliation: "National School of Computer Sciences, University of Manouba; LARODEC Laboratory, Institut Supérieur de Gestion de Tunis"
+  - family-names: "Chaieb"
+    given-names: "Marouene"
+    affiliation: "National School of Computer Sciences, University of Manouba; LARODEC Laboratory, Institut Supérieur de Gestion de Tunis"
+  - family-names: "Yaddaden"
+    given-names: "Yacine"
+    affiliation: "Department of Mathematics, Computer Science, and Engineering, University of Quebec at Rimouski"
+keywords:
+  - "Retrieval-Augmented Generation"
+  - "Large Language Models"
+  - "Causal Inference"
+  - "Counterfactual Reasoning"
+  - "Trustworthy AI"
+  - "Explainable AI"
+  - "Robustness"
+  - "AI Safety"
+  - "Knowledge-Augmented Language Models"
+preferred-citation:
+  type: unpublished
+  title: "Beyond Similarity: Causal and Counterfactual RAG for Robust, Safe Knowledge-Augmented LLMs"
+  authors:
+    - family-names: "Boulila"
+      given-names: "Wadii"
+    - family-names: "Jamaoui"
+      given-names: "Nihed"
+    - family-names: "Chaieb"
+      given-names: "Marouene"
+    - family-names: "Yaddaden"
+      given-names: "Yacine"
+  notes: "Manuscript under review at Computer Science Review"
